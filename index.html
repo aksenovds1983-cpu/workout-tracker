@@ -18,19 +18,65 @@
         <a href="about.html">О проекте</a>
       </nav>
 
-      <h1>🏋️ Трекер тренировок</h1>
-      <p class="subtitle">Добро пожаловать на главную страницу проекта.</p>
-    </div>
+            <!-- HERO БЛОК -->
+      <div style="background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); padding: 12px 20px; border-radius: 12px; display: inline-block; margin-bottom: 20px; color: #38bdf8; font-weight: 600;">
+        Добро пожаловать в Workout Tracker!
+      </div>
+
+      <h1>Считай калории. Записывай победы.</h1>
+      <p class="subtitle">Простой трекер, который поможет не забросить тренировки. Считай калории, записывай прогресс и становись лучше каждый день.</p>
+      
+      <div style="margin-top: 30px;">
+        <a href="app.html" class="btn-primary" style="padding: 15px 35px; font-size: 18px;">Начать тренировку</a>
+      </div>
   </header>
 
   <main class="container">
-    <section class="content-section" style="text-align: center; min-height: 40vh; display: flex; flex-direction: column; justify-content: center;">
-      <h2>Здесь скоро что-то будет!</h2>
-      <p>Мы работаем над наполнением главной страницы.</p>
-      <div class="cta-box" style="margin-top: 20px;">
-        <a href="app.html" class="btn-primary">Перейти к тренировкам</a>
+    
+    <!-- БЛОК ПРЕИМУЩЕСТВ -->
+    <section class="content-section" style="text-align: center; margin-bottom: 30px;">
+      <h2>Почему это удобно?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>🔥 Учёт калорий</h3>
+          <p>Автоматический расчёт сожжённых калорий для кардио и силовых тренировок.</p>
+        </div>
+        <div class="feature-card">
+          <h3>📊 История</h3>
+          <p>Все твои тренировки сохраняются в браузере. Данные не пропадут даже при закрытии вкладки.</p>
+        </div>
+        <div class="feature-card">
+          <h3>🌙 Две темы</h3>
+          <p>Переключайся между светлой и тёмной темой в один клик.</p>
+        </div>
       </div>
     </section>
+
+    <!-- БЛОК КАК ЭТО РАБОТАЕТ -->
+    <section class="content-section" style="text-align: center;">
+      <h2>Как это работает?</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 20px;">
+        <div style="flex: 1; min-width: 200px; background: rgba(15, 23, 42, 0.5); padding: 20px; border-radius: 12px; border: 1px solid #334155;">
+          <h3 style="color: #38bdf8; font-size: 28px; margin-bottom: 10px;">1</h3>
+          <p style="color: #cbd5e1;"><strong>Выбери тип</strong><br>Кардио или силовая</p>
+        </div>
+        <div style="flex: 1; min-width: 200px; background: rgba(15, 23, 42, 0.5); padding: 20px; border-radius: 12px; border: 1px solid #334155;">
+          <h3 style="color: #38bdf8; font-size: 28px; margin-bottom: 10px;">2</h3>
+          <p style="color: #cbd5e1;"><strong>Укажи время</strong><br>Введи длительность в минутах</p>
+        </div>
+        <div style="flex: 1; min-width: 200px; background: rgba(15, 23, 42, 0.5); padding: 20px; border-radius: 12px; border: 1px solid #334155;">
+          <h3 style="color: #38bdf8; font-size: 28px; margin-bottom: 10px;">3</h3>
+          <p style="color: #cbd5e1;"><strong>Смотри результат</strong><br>Получай статистику и калории</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРИЗЫВ К ДЕЙСТВИЮ -->
+    <section class="cta-box" style="margin-top: 40px; text-align: center;">
+      <p>Готов изменить себя к лучшему?</p>
+      <a href="app.html" class="btn-primary">Перейти в трекер</a>
+    </section>
+
   </main>
 
   <footer class="site-footer">
@@ -40,7 +86,6 @@
     </div>
   </footer>
 
-  <!-- Подключение модуля темы -->
   <script type="module">
     import { initTheme } from './js/theme.js';
     initTheme();

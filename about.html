@@ -19,21 +19,50 @@
       </nav>
 
       <h1>О проекте</h1>
-      <p class="subtitle">Всё, что нужно знать о нашем приложении.</p>
+      <p class="subtitle">Информация о приложении, его целях и технологиях.</p>
     </div>
   </header>
 
   <main class="container">
+    
     <section class="content-section">
-      <h2>Добро пожаловать!</h2>
-      <p><strong>Workout Tracker</strong> — это простой и удобный инструмент, созданный для того, чтобы помочь вам отслеживать физическую активность.</p>
-      
-      <h3>Зачем это нужно?</h3>
-      <p>Регулярные записи о тренировках помогают видеть прогресс и поддерживать мотивацию. Наше приложение считает калории и сохраняет историю в браузере.</p>
-
-      <h3>Технологии</h3>
-      <p>Приложение написано на «чистом» JavaScript (Vanilla JS) без фреймворков. Код разделён на модули.</p>
+      <h2>Цель проекта</h2>
+      <p><strong>Workout Tracker</strong> — это учебный pet-проект, созданный для отработки навыков работы с нативным JavaScript и DOM API. Приложение решает практическую задачу: помогает пользователю вести дневник тренировок, не прибегая к помощи сложных сторонних сервисов.</p>
+      <p>Все данные хранятся локально в браузере пользователя, что обеспечивает приватность и скорость работы.</p>
     </section>
+
+    <section class="content-section">
+      <h2>Стек технологий</h2>
+      <ul>
+        <li><strong>HTML5:</strong> семантическая разметка, доступность (a11y).</li>
+        <li><strong>CSS3:</strong> Flexbox, Grid, CSS-переменные, тёмная и светлая темы.</li>
+        <li><strong>JavaScript (ES6+):</strong> ES-модули (import/export), работа с массивами, объектами и LocalStorage.</li>
+        <li><strong>Архитектура:</strong> разделение кода на модули (UI, Storage, Theme, Main).</li>
+      </ul>
+    </section>
+
+    <section class="content-section">
+      <h2>Как это работает?</h2>
+      <p>Приложение разделено на четыре модуля, которые общаются между собой:</p>
+      <ol style="margin-left: 20px; color: #cbd5e1; line-height: 1.8;">
+        <li><code>storage.js</code> — отвечает за сохранение и загрузку данных из <code>localStorage</code>.</li>
+        <li><code>ui.js</code> — отвечает за отрисовку карточек и расчёт калорий.</li>
+        <li><code>theme.js</code> — управляет переключением между тёмной и светлой темами.</li>
+        <li><code>main.js</code> — связывает всё вместе, слушая события формы и кликов.</li>
+      </ol>
+    </section>
+
+    <section class="content-section">
+      <h2>Об авторе</h2>
+      <p>Проект разработан в рамках обучения на платформе Hexlet.</p>
+      <p><strong>Автор:</strong> Аксенов Дмитрий</p>
+      
+      <div class="cta-box" style="margin-top: 20px;">
+        <p>Исходный код проекта доступен на GitHub:</p>
+        <a href="https://github.com/aksenovds1983-cpu/workout-tracker" target="_blank" class="btn-primary" style="background: #334155; color: white;">Открыть репозиторий</a>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
@@ -43,10 +72,11 @@
     </div>
   </footer>
 
-  <!-- Подключение модуля темы -->
   <script type="module">
     import { initTheme } from './js/theme.js';
     initTheme();
   </script>
+</body>
+</html>
 </body>
 </html>
